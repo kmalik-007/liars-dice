@@ -1,7 +1,7 @@
 # Liar's Dice — AI Final Project
 
 > An intelligent Liar's Dice engine built for CSE 352 (Artificial Intelligence) at Stony Brook University.  
-> Live demo → **[your-username.github.io/liars-dice](https://your-username.github.io/liars-dice](https://kmalik-007.github.io/liars-dice/)**
+> Live demo → [kmalik-007.github.io/liars-dice](https://kmalik-007.github.io/liars-dice/)
 
 ---
 
@@ -13,7 +13,8 @@ This is a fully self-contained, single-file browser game that pits you against u
 
 ## Screenshot
 
-> *(Replace this with an actual screenshot once deployed — drag a `.png` into this section on GitHub)*
+> <img width="2218" height="1362" alt="image" src="https://github.com/user-attachments/assets/d749fa57-7138-4430-8707-4432a0b3215c" />
+
 
 ---
 
@@ -43,20 +44,7 @@ The core challenge in Liar's Dice is that the AI never sees its opponents' dice.
 
 ---
 
-## Running Locally
 
-No setup required. Clone the repo and open the file:
-
-```bash
-git clone https://github.com/your-username/liars-dice.git
-cd liars-dice
-open index.html        # macOS
-# or just drag index.html into any browser
-```
-
-The entire project is a single HTML file (`index.html`). All JavaScript, CSS, and assets are inline. No server, no npm, no build tools. Implements all logic from Python Notebook file. 
-
----
 
 ## Deployment
 
@@ -75,8 +63,9 @@ To deploy your own copy:
 
 ```
 liars-dice/
-└── index.html      # The entire project — game, AI engine, UI, presentation deck, info (about) page
-└── README.md       # This file
+└── index.html                      # The entire project — game, AI engine, UI, presentation deck, info (about) page
+└── liars_dice_game_4player.ipynb   # The entire python backend — hardcoded core game functions, logic, experiments, tests and rough runnable game
+└── README.md                       # This file
 ```
 
 The single HTML file contains, in order:
@@ -102,4 +91,4 @@ The single HTML file contains, in order:
 **Course:** CSE 352 — Artificial Intelligence  
 **Institution:** Stony Brook University  
 **Term:** Fall 2026  
-**Author:** KM
+**Author:** Krish Malik
