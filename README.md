@@ -44,21 +44,6 @@ The core challenge in Liar's Dice is that the AI never sees its opponents' dice.
 
 ---
 
-
-
-## Deployment
-
-This project is hosted as a static page via **GitHub Pages**.
-
-To deploy your own copy:
-
-1. Push `index.html` to the root of a public GitHub repository
-2. Go to **Settings → Pages**
-3. Set source to `main` branch, `/ (root)` folder
-4. GitHub will publish it at `https://your-username.github.io/repo-name`
-
----
-
 ## File Structure
 
 ```
