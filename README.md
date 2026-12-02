@@ -1,7 +1,7 @@
 # Liar's Dice — AI Final Project
 
 > An intelligent Liar's Dice engine built for CSE 352 (Artificial Intelligence) at Stony Brook University.  
-> Live demo → **[your-username.github.io/liars-dice](https://your-username.github.io/liars-dice)**
+> Live demo → **[your-username.github.io/liars-dice](https://your-username.github.io/liars-dice](https://kmalik-007.github.io/liars-dice/)**
 
 ---
 
